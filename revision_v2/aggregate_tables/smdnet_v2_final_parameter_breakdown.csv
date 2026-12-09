@@ -1,0 +1,7 @@
+component,parameters,trainable_parameters
+visual_encoder,17490496,17490496
+audio_encoder,10061760,10061760
+visual_projection,164736,164736
+audio_projection,164736,164736
+fusion_classifier,526337,526337
+TOTAL,28408065,28408065

@@ -1,0 +1,5 @@
+model,encoding,tn,fp,specificity,specificity_ci95_lower,specificity_ci95_upper,fpr,fpr_ci95_lower,fpr_ci95_upper
+Full_SSL,original,72,0,1.0,0.9500559162941453,1.0,0.0,0.0,0.049944083705854674
+Full_SSL,normalized,72,0,1.0,0.9500559162941453,1.0,0.0,0.0,0.049944083705854674
+NoSSL,original,72,0,1.0,0.9500559162941453,1.0,0.0,0.0,0.049944083705854674
+NoSSL,normalized,72,0,1.0,0.9500559162941453,1.0,0.0,0.0,0.049944083705854674

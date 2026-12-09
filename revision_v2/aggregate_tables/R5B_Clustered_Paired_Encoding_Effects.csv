@@ -1,0 +1,15 @@
+cohort,model,comparison,metric,difference,ci95_lower,ci95_upper,valid_replications
+Full_Test,Full_SSL,normalized_minus_original,accuracy,-0.21991178323881544,-0.26045465205162277,-0.18353422919727466,2000
+Full_Test,Full_SSL,normalized_minus_original,balanced_accuracy,-0.11250805931657004,-0.13324608181882414,-0.09390005879985594,2000
+Full_Test,Full_SSL,normalized_minus_original,sensitivity,-0.22501611863313997,-0.26649216363764816,-0.18780011759971177,2000
+Full_Test,Full_SSL,normalized_minus_original,specificity,0.0,0.0,0.0,2000
+Full_Test,Full_SSL,normalized_minus_original,roc_auc,-0.025301776631563744,-0.035872450031217896,-0.01574144412714921,2000
+Full_Test,Full_SSL,normalized_minus_original,brier_score,0.08739713845831712,0.06754676481558461,0.10913089911376338,2000
+Full_Test,Full_SSL,normalized_minus_original,mean_fake_score,-0.15120266966138485,-0.17986653275011488,-0.12526379282889435,2000
+Full_Test,NoSSL,normalized_minus_original,accuracy,-0.23976055450535594,-0.28495348215449745,-0.1963346179209266,2000
+Full_Test,NoSSL,normalized_minus_original,balanced_accuracy,-0.12266279819471315,-0.14573980297172506,-0.10040934643041001,2000
+Full_Test,NoSSL,normalized_minus_original,sensitivity,-0.2453255963894262,-0.2914796059434501,-0.2008186928608199,2000
+Full_Test,NoSSL,normalized_minus_original,specificity,0.0,0.0,0.0,2000
+Full_Test,NoSSL,normalized_minus_original,roc_auc,-0.0355236764811232,-0.047735456575382085,-0.02408905591522923,2000
+Full_Test,NoSSL,normalized_minus_original,brier_score,0.1555992547016989,0.12701309574448766,0.1850609521144815,2000
+Full_Test,NoSSL,normalized_minus_original,mean_fake_score,-0.24662888127707572,-0.28241478548801924,-0.2113094606618556,2000

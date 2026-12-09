@@ -1,0 +1,16 @@
+identity_role,identity_column,split_a,split_b,unique_a,unique_b,overlap_count
+source,source_key_metadata,train,val,350,75,0
+source,source_key_metadata,train,test,350,75,0
+source,source_key_metadata,val,test,75,75,0
+source,source_key_inventory,train,val,350,75,0
+source,source_key_inventory,train,test,350,75,0
+source,source_key_inventory,val,test,75,75,0
+source,source,train,val,350,75,0
+source,source,train,test,350,75,0
+source,source,val,test,75,75,0
+target,target1_clean,train,val,525,502,502
+target,target1_clean,train,test,525,498,498
+target,target1_clean,val,test,502,498,492
+target,target2_clean,train,val,496,337,326
+target,target2_clean,train,test,496,332,323
+target,target2_clean,val,test,337,332,216

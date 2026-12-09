@@ -1,0 +1,4 @@
+split,FakeVideo-FakeAudio,FakeVideo-RealAudio,RealVideo-FakeAudio,RealVideo-RealAudio
+test,1583,1444,75,72
+train,7597,6788,349,331
+validation,1639,1451,75,72

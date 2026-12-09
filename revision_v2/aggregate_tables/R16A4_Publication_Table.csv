@@ -1,0 +1,7 @@
+Media property,Unit,Videos audited,Mean absolute difference,Median absolute difference,95th percentile absolute difference,Maximum absolute difference,Videos with numerical differences
+Average frame rate,fps,6411,0.0,0.0,0.0,0.0,0
+Nominal frame rate,fps,6411,0.0,0.0,0.0,0.0,0
+Decoded frame count,frames,6411,0.0,0.0,0.0,0.0,0
+Video duration,ms,6411,0.0,0.0,0.0,0.0,0
+Audio duration,ms,6411,11.75051,0.751,56.0,60.0,4521
+Container duration,ms,6411,11.674408,0.494,56.0,60.0,3635
