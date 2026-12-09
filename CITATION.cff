@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below. Data: https://doi.org/10.5281/zenodo.23288367"
-title: "SMD-Net V2: code for 'Beyond Benchmark Accuracy: Investigating Encoding Bias and Robustness in Audiovisual Deepfake Detection'"
+title: "SMD-Net V2: code and revision materials for 'Investigating Encoding Bias and Benchmark Reliability in Audiovisual Deepfake Detection on FakeAVCeleb'"
 type: software
-version: "1.0.0"
+version: "2.0.0"
 license: MIT
 repository-code: "https://github.com/abidjameel717/SMDNet"
 keywords:
@@ -33,7 +33,7 @@ authors:
     given-names: Iftikhar Ali
 preferred-citation:
   type: article
-  title: "Beyond Benchmark Accuracy: Investigating Encoding Bias and Robustness in Audiovisual Deepfake Detection"
+  title: "Investigating Encoding Bias and Benchmark Reliability in Audiovisual Deepfake Detection on FakeAVCeleb"
   journal: "Scientific Reports"
   status: submitted
   year: 2026
