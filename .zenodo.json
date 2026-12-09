@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
-  "title": "SMD-Net V2: code for 'Beyond Benchmark Accuracy: Investigating Encoding Bias and Robustness in Audiovisual Deepfake Detection'",
-  "description": "<p>Code accompanying the manuscript <em>Beyond Benchmark Accuracy: Investigating Encoding Bias and Robustness in Audiovisual Deepfake Detection</em> (submitted to Scientific Reports). It contains the complete development notebook, a clean reproduction notebook, the revision analyses (identity-clean audit, full-test-set codec normalisation and compute cost) and scripts that regenerate every figure. Trained checkpoints, frozen splits, predictions and result tables are archived in a separate Zenodo data record. FakeAVCeleb videos are not redistributed.</p>",
+  "title": "SMD-Net V2: code and revision materials for 'Investigating Encoding Bias and Benchmark Reliability in Audiovisual Deepfake Detection on FakeAVCeleb'",
+  "description": "<p>Code accompanying the manuscript <em>Investigating Encoding Bias and Benchmark Reliability in Audiovisual Deepfake Detection on FakeAVCeleb</em> (Scientific Reports, under revision). It contains the development notebook, a clean reproduction notebook, the first-revision cells (identity audit, full-test-set re-encoding and compute cost) and, in <code>revision_v2/</code>, the major-revision analyses: score distributions and calibration, threshold re-selection on re-encoded validation data, source-identity-clustered bootstrap, the naturally H.264 subset, the FFprobe media-property audit and the 48-video diagnostic re-verification. <code>revision_v2</code> includes video-level predictions without file paths or identities, result tables, SHA-256 checksums, and scripts that verify the reported metrics and re-run the threshold and bootstrap analyses without the original media. Trained checkpoints, frozen splits and original predictions are archived in a separate Zenodo data record. FakeAVCeleb videos are not redistributed.</p>",
   "creators": [
     {
       "name": "Mazhar, Ahmad A."
@@ -39,7 +39,7 @@
     "reproducibility"
   ],
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "notes": "Supported by the Princess Nourah bint Abdulrahman University Researchers Supporting Project number (PNURSP2026R972), Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia.",
   "related_identifiers": [
     {
