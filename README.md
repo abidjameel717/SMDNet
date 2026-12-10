@@ -8,11 +8,11 @@ Code for the manuscript:
 
 SMD-Net V2 is an audiovisual deepfake detector (CNN–Transformer visual encoder, CNN–BiLSTM audio encoder, optional contrastive pretraining and supervised fusion; 28.4 M parameters). The study evaluates it on FakeAVCeleb v1.2 under a frozen, source-identity-disjoint protocol. A training-free codec rule reaches 0.973 balanced accuracy on the test set. After common H.264/AAC re-encoding, balanced accuracy of the frozen models falls by 11–12 percentage points (accuracy by 22–24 points), while ROC-AUC remains 0.975 and 0.965. The findings establish sensitivity to the evaluated encoding transformation on FakeAVCeleb, not a specific causal shortcut.
 
-[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23288367.svg)](https://doi.org/10.5281/zenodo.23288367) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23289450.svg)](https://doi.org/10.5281/zenodo.23289450)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23288367.svg)](https://doi.org/10.5281/zenodo.23288367) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23289450.svg)](https://doi.org/10.5281/zenodo.23289450) [![Revision DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25027937.svg)](https://doi.org/10.5281/zenodo.25027937)
 
 **Data, checkpoints and predictions:** [doi.org/10.5281/zenodo.23288367](https://doi.org/10.5281/zenodo.23288367) · **Code (original release):** [doi.org/10.5281/zenodo.23289450](https://doi.org/10.5281/zenodo.23289450)
 
-Revision materials are available in the `revision_v2` directory. The version-specific Zenodo DOI will be added following archival of release v2.0.0.
+**Code and revision materials (release v2.0.0):** [doi.org/10.5281/zenodo.25027937](https://doi.org/10.5281/zenodo.25027937). The revision analyses are in the `revision_v2` directory. The DOI [10.5281/zenodo.23289449](https://doi.org/10.5281/zenodo.23289449) always resolves to the latest version of the code.
 
 ## Repository structure
 
