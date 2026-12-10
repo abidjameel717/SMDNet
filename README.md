@@ -1,5 +1,5 @@
 # SMD-Net V2 — encoding bias and benchmark reliability on FakeAVCeleb
-
+ 
 Code for the manuscript:
 
 > **Investigating Encoding Bias and Benchmark Reliability in Audiovisual Deepfake Detection on FakeAVCeleb**
